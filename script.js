@@ -40,7 +40,7 @@ projects:[
 products:[
 {title:"YourBudget",img:"https://imfoooficial.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-23-at-05.51.49.jpeg",emoji:"🍫",price:"",mode:"fixed",type:"link",url:"https://lynk.id/imfoo/lz4n224wd1vy/checkout",desc:{en:"A cozy personal finance app to track income, expenses and budgets.",id:"Aplikasi keuangan pribadi yang nyaman untuk mencatat pemasukan, pengeluaran, dan anggaran."}},
 {title:"Toko Shopee",emoji:"🛒",price:"",mode:"fixed",type:"other",url:"https://s.shopee.co.id/2qUvYqMzIn",desc:{en:"Visit my store on Shopee.",id:"Kunjungi toko saya di Shopee."}}],
-skills:["HTML","CSS","JavaScript","PHP","MySQL","WordPress","Elementor","System Analysis","Admin Marketplace","Customer Service","Github","Web Developer","AI Trainer"],
+skills:["HTML","CSS","JavaScript","PHP","MySQL","WordPress","Elementor","System Analysis","Admin Marketplace","Customer Service","Github","Web Developer","Bahasa Indonesia (Native)","Penulisan & Proofreading"],
 contact:{email:"imfoo1298@gmail.com",github:"",linkedin:"",instagram:"https://www.instagram.com/imasfoo/"}};
 const $=s=>document.querySelector(s),KEY='imas-portfolio-v1';
 let S,edit=false,lang=localStorage.getItem('lang')||(navigator.language||'en').slice(0,2);
