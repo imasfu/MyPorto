@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Imas Masfuah | Portfolio</title>
+<meta name="description" content="Portfolio Imas Masfuah, Information Systems student and web developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg"><i></i><i></i><i></i></div>
+<header class="nav glass">
+  <a class="logo" href="#top">My Portofolio<span></span></a>
+  <nav><a href="#about" data-t="about"></a><a href="#projects" data-t="projects"></a><a href="#products" data-t="products"></a><a href="#skills" data-t="skills"></a><a href="#contact" data-t="contact"></a></nav>
+  <select id="lang" aria-label="Language"></select>
+</header>
+<main id="top">
+  <section class="wrap hero" id="about">
+    <div>
+      <p class="hi" data-t="hi"></p>
+      <h1 data-f="name"></h1>
+      <h2 data-f="role"></h2>
+      <p class="bio" data-f="bio"></p>
+      <a class="btn" href="#projects" data-t="cta1"></a>
+      <a class="btn ghost" href="#contact" data-t="cta2"></a>
+    </div>
+    <div><div id="photo" class="photo" title="Change photo"></div><input type="file" id="file" accept="image/*" hidden></div>
+  <div class="extra"><div class="grid"><div class="glass info stat"><b>7+</b><p data-t="s1"></p></div><div class="glass info stat"><b>7</b><p data-t="s2"></p></div><div class="glass info stat"><b>7</b><p data-t="s3"></p></div></div><h2 data-t="abouts"></h2><div class="grid"><div class="glass info"><h3 data-t="a1h"></h3><p data-t="a1p"></p></div><div class="glass info"><h3 data-t="a2h"></h3><p data-t="a2p"></p></div><div class="glass info"><h3 data-t="a3h"></h3><p data-t="a3p"></p></div></div></div>
+  </section>
+  <section class="wrap sec" id="projects">
+    <h2 data-t="projects"></h2><p class="lead" data-t="psub"></p>
+    <div class="grid" id="plist"></div>
+    <button class="btn ed" id="addproj">+ Add project</button>
+  </section>
+  <section class="wrap sec" id="products">
+    <h2 data-t="products"></h2><p class="lead" data-t="prsub"></p>
+    <div class="grid" id="prlist"></div>
+    <button class="btn ed" id="addprod">+ Add product</button>
+    <div class="grid"><div class="glass info"><h3 data-t="o1h"></h3><p data-t="o1p"></p></div><div class="glass info"><h3 data-t="o2h"></h3><p data-t="o2p"></p></div><div class="glass info"><h3 data-t="o3h"></h3><p data-t="o3p"></p></div></div>
+  </section>
+  <section class="wrap sec" id="skills">
+    <h2 data-t="skills"></h2>
+    <div class="chips big" id="slist"></div>
+    <div class="grid"><div class="glass info"><h3 data-t="k1h"></h3><p data-t="k1p"></p></div><div class="glass info"><h3 data-t="k2h"></h3><p data-t="k2p"></p></div><div class="glass info"><h3 data-t="k3h"></h3><p data-t="k3p"></p></div></div>
+  </section>
+  <section class="wrap sec" id="contact">
+    <div class="glass cta">
+      <h2 data-t="contact"></h2>
+      <p data-t="csub"></p>
+      <div class="row" id="clinks"></div>
+      <button class="btn ghost ed" id="editc">Edit contact</button>
+    </div>
+    <div class="grid"><div class="glass info"><h3 data-t="c1h"></h3><p data-t="c1p"></p></div><div class="glass info"><h3 data-t="c2h"></h3><p data-t="c2p"></p></div><div class="glass info"><h3 data-t="c3h"></h3><p data-t="c3p"></p></div></div>
+  </section>
+</main>
+<footer class="foot" data-t="foot"></footer>
+<dialog id="modal" class="glass">
+  <div class="mbar"><b id="mtitle"></b><span><a class="btn ghost" id="mopen" target="_blank" rel="noopener">&#8599;</a><button class="btn" id="mclose">&#10005;</button></span></div>
+  <iframe id="frame" title="Preview" loading="lazy"></iframe>
+  <p class="note">Blank? Some sites block previews. Use the &#8599; button to open it in a new tab.</p>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
