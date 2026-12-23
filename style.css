@@ -75,3 +75,19 @@ a,button,select{cursor:pointer}
 .sec>.grid,.sec>.chips+.grid{margin-top:26px}
 main>section{min-height:75vh}
 @media(max-width:760px){.hero{grid-template-columns:1fr}}
+
+/* Tampilan HP */
+@media(max-width:760px){
+.nav{border-radius:22px;padding:10px 14px;top:8px;gap:6px}
+.logo{font-size:19px}
+.nav nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;justify-content:space-between;gap:0}
+.nav nav a{font-size:12.5px;padding:5px 9px;white-space:nowrap}
+select{font-size:12px;padding:4px 8px}
+.hero{padding-top:28px;gap:20px}
+.hero>div:nth-child(2){order:-1}
+.photo{width:190px}
+.hero>div:first-child h2{font-size:16px}
+.bio{font-size:14px}
+.grid{grid-template-columns:1fr}
+.btn:hover{transform:none}
+}
